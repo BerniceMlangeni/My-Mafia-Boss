@@ -87,7 +87,7 @@ document.addEventListener('keydown', e => {
 if (REUNION_DATE) {
   const days = Math.ceil((new Date(REUNION_DATE + 'T00:00') - new Date()) / 86400000);
   $('count').textContent = days > 0
-    ? `About ${days} ${days === 1 ? 'day' : 'days'} until we meet`
+    ? ` Just a few more ${days === 1 ? 'day' : 'days'} until we meet`
     : 'Any day now';
 }
 show(0);
